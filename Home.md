@@ -2,4 +2,4 @@
 ##Hello##
 
 
-[link](link)
+[link name](link)
