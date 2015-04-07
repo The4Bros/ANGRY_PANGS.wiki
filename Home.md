@@ -5,7 +5,7 @@
 [link name](link)
 
 
-![](http://www.lemonamiga.com/games/popup_screen_index.php?id=815&screenname=pang_01.png)
+![](http://gamesdbase.com/Media/SYSTEM/Atari_ST/Title/big/Pang_-_1990_-_Ocean_Software_Ltd..jpg)
 
 
 
