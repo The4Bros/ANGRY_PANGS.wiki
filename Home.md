@@ -5,7 +5,7 @@
 [link name](link)
 
 
-![](http://www.retroalba.es/wp-content/uploads/2015/01/sp1-680x365_c.jpg)
+![](http://www.lemonamiga.com/games/popup_screen_index.php?id=815&screenname=pang_01.png&kuk=1)
 
 
 
